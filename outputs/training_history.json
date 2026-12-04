@@ -1,0 +1,83 @@
+{
+  "arch": "custom",
+  "device": "cpu",
+  "num_classes": 6,
+  "class_names": [
+    "Apple___healthy",
+    "Corn___Common_rust",
+    "Potato___Late_blight",
+    "Tomato___Early_blight",
+    "Tomato___Powdery_mildew",
+    "Tomato___healthy"
+  ],
+  "best_val_acc": 1.0,
+  "test_loss": 0.16109,
+  "test_acc": 1.0,
+  "checkpoint_path": "C:\\Users\\vp955\\Downloads\\project\\checkpoints\\best_model.pt",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.67671,
+      "train_acc": 0.328,
+      "val_loss": 1.79857,
+      "val_acc": 0.16667,
+      "lr": 0.001
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.25542,
+      "train_acc": 0.728,
+      "val_loss": 1.84195,
+      "val_acc": 0.16667,
+      "lr": 0.001
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.91381,
+      "train_acc": 0.832,
+      "val_loss": 1.85624,
+      "val_acc": 0.33333,
+      "lr": 0.001
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.60982,
+      "train_acc": 0.864,
+      "val_loss": 1.70342,
+      "val_acc": 0.33333,
+      "lr": 0.001
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.43057,
+      "train_acc": 0.832,
+      "val_loss": 1.72042,
+      "val_acc": 0.33333,
+      "lr": 0.001
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.34796,
+      "train_acc": 0.888,
+      "val_loss": 1.50924,
+      "val_acc": 0.33333,
+      "lr": 0.0005
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.25566,
+      "train_acc": 0.92,
+      "val_loss": 0.61606,
+      "val_acc": 0.72222,
+      "lr": 0.0005
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.22548,
+      "train_acc": 0.952,
+      "val_loss": 0.16449,
+      "val_acc": 1.0,
+      "lr": 0.0005
+    }
+  ]
+}
